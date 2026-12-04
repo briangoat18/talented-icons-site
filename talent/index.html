@@ -27,9 +27,11 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
 .draft{background:#11162a;border-bottom:1px solid #22305c;color:#c9d6ff;font-size:13px;text-align:center;padding:8px 16px}
 nav{position:sticky;top:0;z-index:5;background:rgba(7,7,10,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:nowrap}
+nav .btn{flex:none;min-height:38px;padding:0 18px 0 calc(18px + .18em);font-size:11px}
 .logo{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;letter-spacing:.02em;text-decoration:none}
-.links{display:flex;gap:26px;margin-left:auto;flex-wrap:wrap}
+.links{display:flex;gap:26px;margin-left:auto;flex-wrap:nowrap}
+@media(max-width:980px){.links{gap:18px}.links a{letter-spacing:.14em}}
 .links a{font-size:12px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--mute)}
 .links a.on{color:var(--ink);border-bottom:1px solid var(--blue);padding-bottom:3px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;font:600 12px Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:0}
@@ -106,7 +108,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .live li i{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(107,147,255,.12);color:var(--blue);font:700 12px Manrope,sans-serif;font-style:normal}
 @media(max-width:860px){.live .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.dot{animation:none}}
-@media(max-width:760px){.totals{grid-template-columns:minmax(0,1fr)}.links{gap:16px;margin-left:0;width:100%;padding-bottom:12px}nav .btn{display:none}.sort{margin-left:0}}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap}.totals{grid-template-columns:minmax(0,1fr)}.links{gap:16px;margin-left:0;width:100%;padding-bottom:12px;flex-wrap:wrap}nav .btn{display:none}.sort{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
