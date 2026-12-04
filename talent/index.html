@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Talent | Talented Icons</title>
+<meta name="description" content="The creators Talented Icons represents, with booking links and media kits. Talented Icons is an official TikTok LIVE Creator Network.">
+<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the agency's own site, quiet luxury, confident, no hype.
+   IDEA: a casting book laid on black velvet, each creator a printed card.
+   PICTURE: the roster grid itself, photo led cards with a chrome rim.
+   COLOUR and TYPE: site black #07070a, chrome gradient, site blue #6b93ff; Cormorant serif + Manrope.
+   LAYOUT: site nav, headline band with totals, niche chips, card grid, partner footer. */
+:root{color-scheme:dark;--bg:#07070a;--panel:#0e0f14;--line:#1f2230;--ink:#f2f3f7;--mute:#9a9fb0;--blue:#6b93ff;
+--chrome:linear-gradient(100deg,#8e939f 0%,#f6f7fa 22%,#a9aebb 42%,#ffffff 58%,#8b909c 78%,#e7e9ef 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.chrome{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.draft{background:#11162a;border-bottom:1px solid #22305c;color:#c9d6ff;font-size:13px;text-align:center;padding:8px 16px}
+nav{position:sticky;top:0;z-index:5;background:rgba(7,7,10,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
+.logo{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+.links{display:flex;gap:26px;margin-left:auto;flex-wrap:wrap}
+.links a{font-size:12px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--mute)}
+.links a.on{color:var(--ink);border-bottom:1px solid var(--blue);padding-bottom:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;font:600 12px Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:0}
+.btn.c{background:var(--chrome);color:#0a0a0d;box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 8px 30px rgba(107,147,255,.18)}
+.btn.o{background:transparent;color:var(--ink);border:1px solid #3a3f52}
+.btn:focus-visible,.chip:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.hero{position:relative;padding:clamp(48px,8vw,104px) 0 clamp(28px,4vw,48px);overflow:hidden}
+.hero::before{content:"TALENTED ICONS TALENTED ICONS TALENTED ICONS";position:absolute;left:-2vw;top:18%;font:600 clamp(80px,14vw,200px)/1 "Cormorant Garamond",serif;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.05);pointer-events:none}
+.hero::after{content:"";position:absolute;right:-10%;top:-30%;width:60vw;height:60vw;background:radial-gradient(closest-side,rgba(107,147,255,.22),transparent);pointer-events:none}
+.eyebrow{color:var(--blue);font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;margin:0 0 14px}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(44px,7vw,88px);line-height:1;margin:0;text-wrap:balance;position:relative;z-index:1}
+h1 em{font-style:italic}
+.lede{color:var(--mute);max-width:56ch;font-size:17px;margin:20px 0 0;position:relative;z-index:1}
+.totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:clamp(28px,4vw,44px);position:relative;z-index:1}
+.totals div{background:var(--panel);padding:20px 22px}
+.totals b{display:block;font:700 clamp(28px,3.6vw,40px)/1 Manrope,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums lining-nums;color:#fff;white-space:nowrap;margin-bottom:8px}
+.totals span{color:var(--mute);font-size:13px}
+.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0 24px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #2a2e3d;background:transparent;color:var(--mute);font:500 14px Manrope,sans-serif;cursor:pointer}
+.chip.on{background:var(--ink);color:#0a0a0d;border-color:var(--ink)}
+.sort{margin-left:0;color:var(--mute);font-size:14px;display:flex;gap:8px;align-items:center}
+.sort select{background:var(--panel);color:var(--ink);border:1px solid #2a2e3d;border-radius:10px;min-height:40px;padding:0 10px;font:16px Manrope,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,272px),1fr));gap:20px;padding-bottom:72px}
+.card{position:relative;background:var(--panel);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 0 0 1px var(--line);transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px #4a5068,0 24px 50px rgba(0,0,0,.5)}
+.ph{position:relative;aspect-ratio:1/1;background:#12141c}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--panel) 2%,transparent 45%)}
+.mono{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,#1c2236,#0c0d12 70%)}
+.mono b{font:italic 500 96px/1 "Cormorant Garamond",serif}
+.need{position:absolute;left:14px;top:14px;z-index:1;font-size:12px;background:rgba(7,7,10,.75);border:1px dashed #4a5068;color:var(--mute);padding:4px 10px;border-radius:999px}
+.big{position:absolute;right:14px;top:14px;z-index:1;font-size:12px;font-weight:600;background:rgba(7,7,10,.75);border:1px solid #2a2e3d;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.body{padding:4px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1;margin-top:-34px;position:relative;z-index:1}
+.name{font:500 32px/1.05 "Cormorant Garamond",serif;margin:0}
+.loc{color:var(--mute);font-size:13px;margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;padding:3px 10px;border-radius:999px;background:#161a26;color:#c9cfdf}
+.stats{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:12px}
+.st{display:grid;grid-template-columns:76px minmax(0,1fr) auto;align-items:baseline;gap:10px;font-size:14px}
+.st i{font-style:normal;color:var(--mute);font-size:12px}
+.st b{font-size:17px;white-space:nowrap}
+.st small{color:var(--mute);white-space:nowrap;font-size:13px}
+.st a{color:var(--mute);text-decoration:none;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st a:hover{color:var(--ink)}
+.asof{font-size:12px;color:var(--mute);margin-top:-4px}.st small.run{color:var(--blue);font-weight:600}
+.partners{font-size:13px;color:var(--mute)}
+.partners b{color:#c9cfdf;font-weight:600}
+.act{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:4px}
+.act .btn{min-width:0;min-height:42px;padding:0 8px 0 calc(8px + .16em);font-size:11px;letter-spacing:.16em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.empty{color:var(--mute);padding:40px 0}
+.cta{border-top:1px solid var(--line);padding:clamp(48px,7vw,96px) 0;text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(107,147,255,.14),transparent 60%)}
+.cta h2{font:500 clamp(36px,5vw,60px)/1.05 "Cormorant Garamond",serif;margin:0 0 14px;text-wrap:balance}
+.cta p{color:var(--mute);margin:0 auto 26px;max-width:52ch}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:22px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.note{font-size:13px;color:var(--mute);margin:-8px 0 24px}
+#roster{padding-top:clamp(16px,3vw,32px)}
+.livebadge{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:7px 14px 7px 12px;border:1px solid #2a2e3d;border-radius:999px;background:rgba(17,20,30,.7);color:var(--ink);font-size:13px;font-weight:600;text-decoration:none;position:relative;z-index:1}
+.livebadge:hover{border-color:var(--blue)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 0 rgba(107,147,255,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(107,147,255,0)}100%{box-shadow:0 0 0 0 rgba(107,147,255,0)}}
+.livetag{font-size:11px;letter-spacing:.14em;color:var(--blue);font-weight:700}
+.live{border-top:1px solid var(--line);padding:clamp(48px,7vw,96px) 0;background:radial-gradient(ellipse at 15% 30%,rgba(107,147,255,.12),transparent 55%)}
+.live .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
+.live .eyebrow{color:var(--blue)}
+.live h2{font:500 clamp(36px,5vw,60px)/1.05 "Cormorant Garamond",serif;margin:0 0 16px;text-wrap:balance}
+.live p{color:var(--mute);margin:0 0 26px;max-width:50ch}
+.live ul{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}
+.live li{display:flex;gap:14px;align-items:flex-start;padding:18px 22px;border-top:1px solid var(--line)}
+.live li:first-child{border-top:0}
+.live li b{display:block;font-weight:600}
+.live li span{color:var(--mute);font-size:14px}
+.live li i{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(107,147,255,.12);color:var(--blue);font:700 12px Manrope,sans-serif;font-style:normal}
+@media(max-width:860px){.live .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+@media(max-width:760px){.totals{grid-template-columns:minmax(0,1fr)}.links{gap:16px;margin-left:0;width:100%;padding-bottom:12px}nav .btn{display:none}.sort{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo chrome" href="/">Talented Icons</a>
+  <div class="links"><a href="/#about">Agency</a><a href="/#services">Services</a><a href="/#process">Process</a><a class="on" href="/talent/">Talent</a></div>
+  <a class="btn c" href="#partner">Get in touch</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <a class="livebadge" href="#live"><span class="dot"></span><span class="livetag">LIVE</span>Official TikTok LIVE Creator Network</a>
+  <p class="eyebrow">Our roster</p>
+  <h1 class="serif">The <em class="chrome">icons</em> we represent.</h1>
+  <p class="lede">Creators across fashion, beauty, lifestyle, fitness, food and western life, managed end to end by our team.</p>
+</div></header>
+
+<main class="wrap" id="roster">
+  <div class="grid" id="grid"></div>
+</main>
+
+<section class="live" id="live"><div class="wrap">
+  <div>
+    <p class="eyebrow">TikTok LIVE</p>
+    <h2>We are an official <em class="chrome">LIVE Creator Network.</em></h2>
+    <p>Talented Icons is an official TikTok LIVE Creator Network. We help creators start streaming, grow their LIVE community and make LIVE a steady part of their business, with our team behind every stream.</p>
+    <div class="row" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn c" href="mailto:management@talentedicons.com?subject=TikTok%20LIVE">Go LIVE with us</a></div>
+  </div>
+  <ul>
+    <li><i>1</i><div><b>Getting set up</b><span>Account setup, your first streams and what to expect.</span></div></li>
+    <li><i>2</i><div><b>Show plans and schedules</b><span>Stream ideas and a schedule your viewers can count on.</span></div></li>
+    <li><i>3</i><div><b>Growing your community</b><span>Ways to bring new viewers in and keep regulars coming back.</span></div></li>
+    <li><i>4</i><div><b>Support between streams</b><span>A team to talk to about what is working and what to try next.</span></div></li>
+  </ul>
+</div></section>
+
+<section class="cta" id="partner"><div class="wrap">
+  <p class="eyebrow">For brands</p>
+  <h2>Partner with our <em class="chrome">talent.</em></h2>
+  <p>Tell us your product, audience and timeline. We will come back with the right creators, a media kit for each and a plan.</p>
+  <div class="row"><a class="btn c" href="mailto:management@talentedicons.com?subject=Brand%20partnership">Partner with our talent</a><a class="btn o" href="mailto:management@talentedicons.com?subject=Representation">Apply for representation</a></div>
+  <p style="margin-top:20px;font-size:14px"><a href="mailto:management@talentedicons.com" style="color:inherit">management@talentedicons.com</a></p>
+</div></section>
+<footer><div class="wrap"><span>© Talented Icons</span><span>Los Angeles and Boston</span></div></footer>
+
+<script>
+{
+const R = [
+ {id:"sydney",name:"Sydney May",loc:"",photo:"sydney.jpg",niche:["Fitness","Travel","Fashion"],tt:{h:"sydneyvmay",f:1900000,l:104000000},ig:{h:"sydneyvmay",f:216000},yt:{h:"sydneyvmay",f:8860,run:1},asof:"TikTok and Instagram Nov 2026, YouTube Dec 4 2026"},
+ {id:"jordan",name:"Jordan Blue",loc:"",photo:"jordan.jpg",niche:["Western","Lifestyle","Fashion","Beauty"],tt:{h:"blue4_j1",f:938000,l:53300000},ig:{h:"blue4_j",f:109000,v:1},asof:"Nov 18 2026"},
+ {id:"bianka",name:"Bianka Garcia",loc:"Chicago",photo:"bianka.jpg",niche:["Beauty","Fashion","Storytime"],tt:{h:"brunettehavingmorefun",f:269000,l:69000000},ig:{h:"biankaagarcia",f:11000},asof:"Nov 2026"},
+ {id:"emily",name:"Emily Sullivan",loc:"Bozeman, Montana",photo:"emily.jpg",niche:["Lifestyle","Travel","Fashion"],ig:{h:"emilysullivan",f:181000},asof:"Nov 2026"},
+ {id:"kat",name:"Kat",loc:"California and New Jersey",photo:"kat.jpg",niche:["Lifestyle","Day in the life"],tt:{h:"katinmytwenties_",f:157000,l:20300000},asof:"Nov 2026"},
+ {id:"lucea",name:"Lucea Wales",loc:"",photo:"lucea.jpg",niche:["Fashion","Jewelry","Try ons"],tt:{h:"lwales24",f:155000,l:30600000},ig:{h:"luceawales",f:3700},asof:"Nov 2026"},
+ {id:"turner",name:"Turner Monteiro",loc:"",photo:"turner.jpg",niche:["Food","Reviews"],tt:{h:"turnermonteir0",f:128000,l:3700000},ig:{h:"turnermonteiro",f:20000},asof:"Nov 2026"},
+ {id:"sadie",name:"Sadie Eden",loc:"British Columbia",photo:"sadie.jpg",niche:["Fashion","Beauty","Lifestyle"],ig:{h:"sadieeden_",f:109000},asof:"Nov 2026"},
+ {id:"maggie",name:"Maggie Recco",loc:"Miami",photo:"maggie.jpg",niche:["Beauty","Fashion","Humor","Storytime"],tt:{h:"maggiereccoo",f:108800,l:23600000},ig:{h:"maggierecco"},asof:"Dec 4 2026"},
+ {id:"hazel",name:"Hazel Hall",loc:"San Diego, California",photo:"hazel.jpg",niche:["Beauty","Fashion","Lifestyle"],tt:{h:"hazelraehall",f:21200,l:2900000},ig:{h:"hazelraehalll",f:1972},asof:"Nov 20 2026"},
+ {id:"cruella",name:"Cruella Morgan",loc:"",photo:"cruella.jpg",niche:["Performance","YouTube Shorts"],tt:{h:"cruellamorgan"},ig:{h:"cruellamorgan",f:672000,v:1},yt:{h:"cruellamorgan",f:9410,run:1},asof:"YouTube Dec 4 2026"}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => n >= 1e6 ? (Math.round(n/1e5)/10).toString().replace(/\.0$/,"") + "M" : n >= 1e3 ? (Math.round(n/100)/10).toString().replace(/\.0$/,"") + "K" : String(n);
+const total = c => (c.tt?.f || 0) + (c.ig?.f || 0) + (c.yt?.f || 0);
+const first = c => c.name.split(" ")[0];
+const INBOX = {jordan:"jordan",bianka:"bianka",lucea:"lucea",maggie:"maggie",kat:"katlin",hazel:"hazel"};
+const KITS = new Set(["sydney","bianka","lucea","kat","turner","emily","sadie","jordan","maggie","hazel","cruella"]);
+const mail = (c, subj) => `mailto:${INBOX[c.id] || "management"}@talentedicons.com?subject=${encodeURIComponent(subj)}`;
+
+const sumF = R.reduce((a,c) => a + total(c), 0);
+const sumL = R.reduce((a,c) => a + (c.tt?.l || 0), 0);
+const niches = [...new Set(R.flatMap(c => c.niche))];
+
+let active = "All", sort = "reach";
+const chipsEl = document.getElementById("chips");
+const drawChips = () => {
+  chipsEl.innerHTML = `<label class="sort">Sort <select id="sort"><option value="reach"${sort==="reach"?" selected":""}>Largest following</option><option value="name"${sort==="name"?" selected":""}>Name</option></select></label>`;
+};
+const stat = (label, p, site) => {
+  if (!p) return "";
+  const url = site === "tt" ? `https://www.tiktok.com/@${encodeURIComponent(p.h)}` : site === "yt" ? `https://www.youtube.com/@${encodeURIComponent(p.h)}` : `https://www.instagram.com/${encodeURIComponent(p.h)}/`;
+  const num = p.f ? `<b>${fmt(p.f)}</b>` : "";
+  const extra = p.l ? `<small>${fmt(p.l)} likes</small>` : p.run ? `<small class="run">Run by us</small>` : p.v ? `<small>Verified</small>` : `<small></small>`;
+  return `<div class="st"><i>${label}</i><span>${num} <a href="${url}" rel="noopener">@${esc(p.h)}</a></span>${extra}</div>`;
+};
+const card = c => {
+  const ph = c.photo
+    ? `<img src="${esc(c.photo)}" alt="${esc(c.name)}" loading="lazy">`
+    : `<div class="mono"><b class="chrome">${esc(c.name[0])}</b></div><span class="need">Photo needed</span>`;
+  return `<article class="card">
+    <div class="ph">${ph}${total(c) ? `<span class="big">${fmt(total(c))} following</span>` : ""}</div>
+    <div class="body">
+      <div><h3 class="name">${esc(c.name)}</h3>${c.loc ? `<div class="loc">${esc(c.loc)}</div>` : ""}</div>
+      <div class="stats">${stat("TikTok", c.tt, "tt")}${stat("Instagram", c.ig, "ig")}${stat("YouTube", c.yt, "yt")}</div>
+      <div class="act"><a class="btn c" href="${esc(mail(c, "Booking: " + c.name))}">Book ${esc(first(c))}</a>${KITS.has(c.id) ? `<a class="btn o" href="kits/${esc(c.id)}.pdf" target="_blank" rel="noopener">Media kit</a>` : `<a class="btn o" href="${esc(mail(c, "Media kit request: " + c.name))}">Request kit</a>`}</div>
+    </div></article>`;
+};
+const grid = document.getElementById("grid");
+const draw = () => {
+  let list = R.slice();
+  list = sort === "name" ? list.sort((a,b) => a.name.localeCompare(b.name)) : list.sort((a,b) => total(b) - total(a));
+  grid.innerHTML = list.length ? list.map(card).join("") : `<p class="empty">No creators in this niche yet.</p>`;
+};
+draw();
+}
+</script>
+</body>
+</html>
