@@ -513,3 +513,7 @@ em { font-style: italic; color: var(--accent-hi); }
 .contact-form .form-note { color: var(--accent); }
 .contact-form .form-note.is-error { color: #d12c2c; }
 .contact-form .form-note a { color: #000; }
+
+/* LIVE network apply link (Dec 5 2026) */
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.inline-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
