@@ -161,7 +161,6 @@ const R = [
  {id:"jordan",name:"Jordan Blue",loc:"",photo:"jordan.jpg",niche:["Western","Lifestyle","Fashion","Beauty"],tt:{h:"blue4_j1",f:938000,l:53300000},ig:{h:"blue4_j",f:109000,v:1},asof:"Nov 18 2026"},
  {id:"bianka",name:"Bianka Garcia",loc:"Chicago",photo:"bianka.jpg",niche:["Beauty","Fashion","Storytime"],tt:{h:"brunettehavingmorefun",f:269000,l:69000000},ig:{h:"biankaagarcia",f:11000},asof:"Nov 2026"},
  {id:"emily",name:"Emily Sullivan",loc:"Bozeman, Montana",photo:"emily.jpg",niche:["Lifestyle","Travel","Fashion"],ig:{h:"emilysullivan",f:181000},asof:"Nov 2026"},
- {id:"kat",name:"Kat",loc:"California and New Jersey",photo:"kat.jpg",niche:["Lifestyle","Day in the life"],tt:{h:"katinmytwenties_",f:157000,l:20300000},asof:"Nov 2026"},
  {id:"lucea",name:"Lucea Wales",loc:"",photo:"lucea.jpg",niche:["Fashion","Jewelry","Try ons"],tt:{h:"lwales24",f:155000,l:30600000},ig:{h:"luceawales",f:3700},asof:"Nov 2026"},
  {id:"turner",name:"Turner Monteiro",loc:"",photo:"turner.jpg",niche:["Food","Reviews"],tt:{h:"turnermonteir0",f:128000,l:3700000},ig:{h:"turnermonteiro",f:20000},asof:"Nov 2026"},
  {id:"sadie",name:"Sadie Eden",loc:"British Columbia",photo:"sadie.jpg",niche:["Fashion","Beauty","Lifestyle"],ig:{h:"sadieeden_",f:109000},asof:"Nov 2026"},
@@ -173,8 +172,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">"
 const fmt = n => n >= 1e6 ? (Math.round(n/1e5)/10).toString().replace(/\.0$/,"") + "M" : n >= 1e3 ? (Math.round(n/100)/10).toString().replace(/\.0$/,"") + "K" : String(n);
 const total = c => (c.tt?.f || 0) + (c.ig?.f || 0) + (c.yt?.f || 0);
 const first = c => c.name.split(" ")[0];
-const INBOX = {jordan:"jordan",bianka:"bianka",lucea:"lucea",maggie:"maggie",kat:"katlin",hazel:"hazel"};
-const KITS = new Set(["sydney","bianka","lucea","kat","turner","emily","sadie","jordan","maggie","hazel","cruella"]);
+const INBOX = {jordan:"jordan",bianka:"bianka",lucea:"lucea",maggie:"maggie",hazel:"hazel"};
+const KITS = new Set(["sydney","bianka","lucea","turner","emily","sadie","jordan","maggie","hazel","cruella"]);
 const mail = (c, subj) => `mailto:${INBOX[c.id] || "management"}@talentedicons.com?subject=${encodeURIComponent(subj)}`;
 
 const sumF = R.reduce((a,c) => a + total(c), 0);
