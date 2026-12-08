@@ -175,7 +175,7 @@ const fmt = n => n >= 1e6 ? (Math.round(n/1e5)/10).toString().replace(/\.0$/,"")
 const total = c => (c.tt?.f || 0) + (c.ig?.f || 0) + (c.yt?.f || 0);
 const first = c => c.name.split(" ")[0];
 const INBOX = {jordan:"jordan",bianka:"bianka",lucea:"lucea",maggie:"maggie",hazel:"hazel"};
-const KITS = new Set(["sydney","bianka","lucea","turner","emily","sadie","jordan","maggie","hazel","cruella"]);
+const KITS = new Set(["anna","jasmine","sydney","bianka","lucea","turner","emily","sadie","jordan","maggie","hazel","cruella"]);
 const mail = (c, subj) => `mailto:${INBOX[c.id] || "management"}@talentedicons.com?subject=${encodeURIComponent(subj)}`;
 
 const sumF = R.reduce((a,c) => a + total(c), 0);
